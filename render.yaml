@@ -1,0 +1,10 @@
+services:
+  - type: web
+    name: rentlens-demo
+    runtime: python
+    plan: free
+    buildCommand: echo ready
+    startCommand: python app.py
+    envVars:
+      - key: PUBLIC_DEMO
+        value: "1"
